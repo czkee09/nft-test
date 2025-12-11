@@ -1,0 +1,25 @@
+{
+  "name": "Test NFT",
+  "description": "This is an NFT for testing",
+  "image": "https://raw.githubusercontent.com/xavier2dc/Poly-X-DeFi-NFT/refs/heads/main/art/Lec1-2024.png",
+  "external_url": "https://raw.githubusercontent.com/czkee09/nft-test/refs/heads/main/nft_metadata_test.json",
+  "attributes": [
+    {
+      "trait_type": "trait1",
+      "value": "value1"
+    },
+    {
+      "trait_type": "trait2",
+      "value": "value2"
+    }
+  ],
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/xavier2dc/Poly-X-DeFi-NFT/refs/heads/main/art/Lec1.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
